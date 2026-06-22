@@ -1,0 +1,21 @@
+{
+  "capturas": [
+    {
+      "nome": "Raichu",
+      "nivel": "100",
+      "local": "Rota 01 - Cinnabar",
+      "imagemUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+      "tipo": "electric",
+      "id": "yh43XA1R52Y"
+    },
+    {
+      "nome": "Charizard",
+      "nivel": "100",
+      "local": "Rota 02 - Cinnabar",
+      "imagemUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+      "tipo": "fire",
+      "id": "rzEzJ2G5zD0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

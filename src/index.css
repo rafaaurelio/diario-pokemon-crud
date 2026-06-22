@@ -1,0 +1,303 @@
+/* =========================================
+   Estilizações Gerais do Projeto
+========================================= */
+
+:root {
+  /* Fontes originais do próprio React */
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #141418; /* Fundo principal da tela */
+  --border: #2A2A32; /* Borda dos cards */
+  --code-bg: #1E1E24; /* Fundo dos cards e áreas de destaque */
+  --shadow: rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+
+  /* Configurações base da página */
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--code-bg); 
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background-color: var(--bg); 
+  text-align: left; 
+  box-shadow: 0 0 30px rgba(0,0,0,0.4); 
+}
+
+/* =========================================
+Estilização da Header na pegada de uma PokeDex
+========================================= */
+
+/* Header Vermelho Profundo para Dark Mode */
+.header-pokedex {
+  background-color: #8B0000; /* Vermelho escuro/vinho */
+  padding: 16px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 4px solid #ffffff; /* A linha vermelha fina e elegante */
+  
+}
+
+.header-pokedex h1 {
+  font-family: var(--heading);
+  font-size: 24px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #FFFFFF;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   Estilizações dos Cards
+========================================= */
+
+/* Layout interno do Card */
+.pokemon-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pokemon-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.pokemon-details h3 {
+  text-transform: capitalize;
+  margin: 0 0 6px 0;
+  font-size: 20px;
+  font-family: var(--heading);
+  color: var(--text-h);
+}
+
+.pokemon-details p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.pokemon-details .local {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.type-badge {
+  color: #39FF14;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.pokemon-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.empty-message {
+  text-align: center;
+  color: var(--text);
+  margin-top: 20px;
+}
+
+/* Cards de Listagem */
+.pokemon-card {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  transition: transform 0.2s;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+
+/* Padrão dos Botões */
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-family: var(--sans);
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-secondary {
+  background-color: #A0A0A5;
+  color: #141418;
+}
+
+.btn-danger {
+  background-color: #D90429;
+  color: #FFFFFF;
+}
+
+.main-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header-actions h2 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  margin: 0;
+}
+
+
+/* =========================================
+   Estilizações do Formulário
+========================================= */
+
+/* Deixa o formulário mais estreito e bem no meio da tela */
+.form-container {
+  background-color: var(--code-bg);
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 450px; 
+  margin: 0 auto; 
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--text-h);
+  font-family: var(--heading);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Deixa os inputs escuros, modernos e com um tamanho daora */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg); 
+  color: var(--text-h);
+  font-family: var(--sans);
+  font-size: 16px;
+  box-sizing: border-box; 
+  transition: border-color 0.2s;
+}
+
+/* Efeito de brilho vermelho ao clicar no input do formulário*/
+.form-input:focus {
+  outline: none;
+  border-color: #E3350D; 
+}
+
+/* Área da Imagem Centralizada */
+.preview-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: var(--bg);
+  border-radius: 8px;
+  border: 1px dashed var(--border);
+}
+
+.preview-container img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* Centraliza os botões lado a lado */
+.form-actions {
+  display: flex;
+  justify-content: center; 
+  gap: 15px;
+}
+
+/* =========================================
+   Estilização pro Botão de Registrar e Salvar
+========================================= */
+
+/* Animação de "respiração" do botão de registrar e Salvar*/
+@keyframes pulse-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(57, 255, 20, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(57, 255, 20, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(57, 255, 20, 0);
+  }
+}
+
+.btn-primary {
+  background-color: #39FF14;
+  color: #141418;
+  padding: 10px 20px;
+  animation: pulse-glow 2s infinite; 
+  transition: all 0.2s ease-in-out; 
+}
+
+/* Efeito ao passar o mouse por cima */
+.btn-primary:hover {
+  transform: scale(1.05); 
+  background-color: #32e612; 
+  animation: none; 
+}
